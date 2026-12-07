@@ -30,19 +30,20 @@ export default function HeroSection({ onClaimOffer }) {
                 }}
               >
                 <span className="relative z-10">Upgrade</span>
-                <svg
-                  viewBox="0 0 260 16"
-                  fill="none"
-                  xmlns="http://www.w3.org/2000/svg"
+                <span
                   aria-hidden="true"
-                  preserveAspectRatio="none"
-                  className="absolute left-[-2%] bottom-[1px] sm:bottom-[3px] lg:bottom-[4px] w-[104%] h-[9px] sm:h-[11px] lg:h-[13px] pointer-events-none select-none z-0"
-                >
-                  <path
-                    d="M2 10.5C58 5.8 148 3.2 257 4.2C259.2 4.3 259.2 6.2 256.8 6.6C162 8.2 66 11.2 3.5 14.5C0.5 14.8 0 11.8 2 10.5Z"
-                    fill="#FDBA14"
-                  />
-                </svg>
+                  className="absolute left-0 lg:w-[257px] w-[105%] bottom-[-6px] sm:bottom-[-7px] lg:bottom-[-8px] h-[6px] sm:h-[7px] lg:h-[8px] pointer-events-none select-none z-0"
+                  style={{
+                    backgroundColor: '#FDBA14',
+                    WebkitMaskImage: "url('/images/brush-stroke.png')",
+                    maskImage: "url('/images/brush-stroke.png')",
+                    WebkitMaskSize: '100% 100%',
+                    maskSize: '100% 100%',
+                    WebkitMaskRepeat: 'no-repeat',
+                    maskRepeat: 'no-repeat',
+                    transform: 'matrix(1, 0, 0, -1, 0, 0)',
+                  }}
+                />
               </span>
               <br />
               <span
@@ -181,21 +182,19 @@ export default function HeroSection({ onClaimOffer }) {
           <button
             type="button"
             onClick={onClaimOffer}
-            className="w-[285px] max-w-full h-[58px] sm:h-[64px] py-4 sm:py-[20px] px-[26px] bg-[#FDBA14] hover:bg-[#f0ad0a] active:scale-[0.99] rounded-[8px] flex flex-row items-center justify-center gap-[15px] transition-all duration-200 cursor-pointer shadow-lg group focus:outline-none focus-visible:ring-2 focus-visible:ring-[#25364A]/40"
+            className="w-auto min-w-[260px] sm:min-w-[285px] max-w-full h-[54px] sm:h-[60px] py-[15px] px-[18px] bg-[#FDBA14] hover:bg-[#f0ad0a] active:scale-[0.99] rounded-[8px] flex flex-row items-center justify-center gap-[15px] transition-all duration-200 cursor-pointer shadow-lg group focus:outline-none focus-visible:ring-2 focus-visible:ring-[#25364A]/40"
           >
             <span
-              className="w-[194px] h-[17px] font-optima text-[16px] leading-[16px] text-center uppercase text-[#25364A] tracking-[1.32px] font-bold whitespace-nowrap select-none flex items-center justify-center flex-none order-0 grow-0 antialiased"
+              className="w-auto sm:min-w-[221px] h-[22px] font-optima text-[20px] sm:text-[24px] leading-[28px] text-[#25364A] font-bold whitespace-nowrap select-none flex items-center justify-center flex-none order-0 grow-0 antialiased"
               style={{
                 fontFamily: "'Optima', sans-serif",
                 fontStyle: 'normal',
                 fontWeight: 700,
-                fontSize: '16px',
-                lineHeight: '16px',
-                letterSpacing: '1.32px',
+                lineHeight: '28px',
                 color: '#25364A',
               }}
             >
-              Claim your 30% off
+              Claim Your 30% Off
             </span>
 
             <span className="w-[18px] h-[18px] flex items-center justify-center flex-none order-1">
