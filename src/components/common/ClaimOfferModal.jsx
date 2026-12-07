@@ -174,12 +174,12 @@ export default function ClaimOfferModal({ isOpen, onClose, onSuccess }) {
             </div>
             <h3 className="font-orpheus text-3xl text-[#242424]">Offer Claimed Successfully!</h3>
             <p className="mt-3 font-optima text-sm text-[#25364A] max-w-[380px] leading-relaxed">
-              Upgrade to Sealy and enjoy an exclusive ₹10,000 exchange benefit on your new mattress.
+              Upgrade to Sealy and enjoy Upto 30% off with an exclusive exchange benefit on your new mattress.
             </p>
             <button
               type="button"
               onClick={handleReset}
-              className="mt-8 w-full max-w-[200px] h-[45px] bg-[#25364A] hover:bg-[#1d2b3b] text-white rounded-[10px] font-medium text-sm transition-colors cursor-pointer"
+              className="mt-8 w-full max-w-[220px] h-[48px] bg-[#25364A] hover:bg-[#1d2b3b] text-white rounded-[10px] font-bold text-base transition-colors cursor-pointer"
             >
               Done
             </button>
@@ -286,7 +286,7 @@ export default function ClaimOfferModal({ isOpen, onClose, onSuccess }) {
             <button
               type="submit"
               disabled={isSubmitting}
-              className="w-full h-[45px] bg-[#25364A] hover:bg-[#1d2b3b] active:scale-[0.99] disabled:opacity-70 disabled:cursor-not-allowed text-white rounded-[10px] font-inter font-medium text-[18px] leading-[22px] flex items-center justify-center transition-all duration-200 cursor-pointer shadow-md focus:outline-none focus-visible:ring-2 focus-visible:ring-[#25364A]"
+              className="w-full h-[48px] bg-[#25364A] hover:bg-[#1d2b3b] active:scale-[0.99] disabled:opacity-70 disabled:cursor-not-allowed text-white rounded-[10px] font-inter font-bold text-[19px] leading-[22px] flex items-center justify-center transition-all duration-200 cursor-pointer shadow-md focus:outline-none focus-visible:ring-2 focus-visible:ring-[#25364A]"
             >
               {isSubmitting ? 'Submitting...' : 'Submit'}
             </button>

@@ -63,9 +63,12 @@ export default function OrthopedicResearchSection() {
             <a
               href="#range"
               onClick={handleNavigateToRange}
-              className="w-[175px] sm:w-[183px] h-[45px] sm:h-[48px] px-5 sm:px-[26px] py-3 sm:py-[20px] bg-[#25364A] hover:bg-[#2d425b] active:bg-[#1c2938] rounded-[4px] flex items-center justify-center transition-colors duration-200 cursor-pointer shadow-md focus:outline-none focus-visible:ring-2 focus-visible:ring-white/40"
+              className="w-fit min-w-[215px] sm:min-w-[235px] h-[50px] sm:h-[54px] px-6 sm:px-7 py-3 sm:py-[18px] bg-[#25364A] hover:bg-[#2d425b] active:bg-[#1c2938] rounded-[4px] flex items-center justify-center transition-colors duration-200 cursor-pointer shadow-md focus:outline-none focus-visible:ring-2 focus-visible:ring-white/40"
             >
-              <span className="font-optima font-[550] text-[13px] sm:text-[14px] leading-[16px] text-center tracking-[1.32px] capitalize text-white select-none whitespace-nowrap">
+              <span
+                className="font-optima font-bold text-[15px] sm:text-[16px] leading-[18px] text-center tracking-[1.32px] capitalize text-white select-none whitespace-nowrap"
+                style={{ fontWeight: 700 }}
+              >
                 Find Your Mattress
               </span>
             </a>

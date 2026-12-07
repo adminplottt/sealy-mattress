@@ -21,7 +21,7 @@ export default function HeroSection({ onClaimOffer }) {
             <p className="w-full font-optima font-normal text-[14px] sm:text-[16px] leading-[22px] sm:leading-[27px] text-center text-[#E7ECED]">
               Exchange your old mattress and enjoy{' '}
               <span className="relative inline-block whitespace-nowrap text-[#B0A774] font-medium">
-                <span className="relative z-10">₹10,000 OFF</span>
+                <span className="relative z-10">Upto 30% OFF</span>
                 <img
                   src="/images/brush-stroke.png"
                   alt=""
@@ -33,25 +33,25 @@ export default function HeroSection({ onClaimOffer }) {
             </p>
           </div>
 
-          <div className="w-full max-w-[700px] h-auto sm:h-[58px] flex justify-center items-center flex-none order-2 self-stretch">
+          <div className="w-full max-w-[700px] h-auto sm:h-[62px] flex justify-center items-center flex-none order-2 self-stretch">
             <button
               type="button"
               onClick={onClaimOffer}
-              className="w-[210px] sm:w-[321px] max-w-[215px] sm:max-w-[321px] h-[38px] sm:h-[58px] py-1.5 sm:py-[20px] px-3.5 sm:px-[26px] bg-[#FFFFFF] hover:bg-white/95 active:scale-[0.99] rounded-[4px] flex flex-row items-center justify-between gap-2 sm:gap-[30px] transition-all duration-200 cursor-pointer shadow-lg group focus:outline-none focus-visible:ring-2 focus-visible:ring-white/40"
+              className="w-auto min-w-[240px] sm:min-w-[340px] max-w-full h-[48px] sm:h-[62px] py-2.5 sm:py-[20px] px-5 sm:px-[30px] bg-[#FFFFFF] hover:bg-white/95 active:scale-[0.99] rounded-[4px] flex flex-row items-center justify-between gap-3 sm:gap-[24px] transition-all duration-200 cursor-pointer shadow-lg group focus:outline-none focus-visible:ring-2 focus-visible:ring-white/40"
             >
               <span
-                className="w-auto sm:w-[221px] font-optima text-[11px] sm:text-[16px] leading-[14px] sm:leading-[16px] text-center uppercase text-[#25364A] tracking-[0.6px] sm:tracking-[1.32px] font-[550] whitespace-nowrap select-none flex items-center justify-center antialiased"
+                className="w-auto font-optima text-[14px] sm:text-[18px] leading-[18px] sm:leading-[20px] text-center uppercase text-[#25364A] tracking-[0.8px] sm:tracking-[1.32px] font-bold whitespace-nowrap select-none flex items-center justify-center antialiased"
                 style={{
                   fontFamily: "'Optima', sans-serif",
-                  fontWeight: 550,
+                  fontWeight: 700,
                 }}
               >
-                Claim your ₹10,000 off
+                Claim Upto 30% off
               </span>
 
-              <span className="w-3.5 h-3.5 sm:w-[18px] sm:h-[18px] flex items-center justify-center flex-none order-1">
+              <span className="w-4 h-4 sm:w-[20px] sm:h-[20px] flex items-center justify-center flex-none order-1">
                 <svg
-                  className="w-3.5 h-3.5 sm:w-[18px] sm:h-[18px] transition-transform duration-200 group-hover:translate-x-1"
+                  className="w-4 h-4 sm:w-[20px] sm:h-[20px] transition-transform duration-200 group-hover:translate-x-1"
                   viewBox="0 0 18 18"
                   fill="none"
                   xmlns="http://www.w3.org/2000/svg"
@@ -60,7 +60,7 @@ export default function HeroSection({ onClaimOffer }) {
                   <path
                     d="M3 9H15M10.5 4.5L15 9L10.5 13.5"
                     stroke="#25364A"
-                    strokeWidth="1.5"
+                    strokeWidth="2"
                     strokeLinecap="round"
                     strokeLinejoin="round"
                   />

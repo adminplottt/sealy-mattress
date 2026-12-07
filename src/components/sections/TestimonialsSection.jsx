@@ -93,13 +93,13 @@ export default function TestimonialsSection() {
           <a
             href="#range"
             onClick={handleNavigateToRange}
-            className="w-[190px] h-[45px] px-6 bg-[#25364A] hover:bg-[#2d425b] active:scale-[0.98] text-white rounded-[4px] flex items-center justify-center transition-all duration-200 cursor-pointer shadow-md select-none focus:outline-none focus-visible:ring-2 focus-visible:ring-[#25364A]"
+            className="w-fit min-w-[215px] h-[48px] px-7 bg-[#25364A] hover:bg-[#2d425b] active:scale-[0.98] text-white rounded-[4px] flex items-center justify-center transition-all duration-200 cursor-pointer shadow-md select-none focus:outline-none focus-visible:ring-2 focus-visible:ring-[#25364A]"
           >
             <span
-              className="font-optima text-[13px] leading-[16px] text-center tracking-[1.32px] capitalize text-white select-none whitespace-nowrap"
+              className="font-optima text-[15px] leading-[18px] text-center tracking-[1.32px] capitalize text-white select-none whitespace-nowrap"
               style={{
                 fontFamily: "'Optima', sans-serif",
-                fontWeight: 550,
+                fontWeight: 700,
                 letterSpacing: '1.32px',
               }}
             >

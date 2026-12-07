@@ -55,14 +55,14 @@ export default function TheSealyDifference() {
           <div className="mt-5 lg:mt-[36px] flex-none order-1">
             <a
               href="#range"
-              className="inline-flex items-center gap-[30px] pb-[7px] border-b-[0.67px] border-[#17212C] text-[#17212C] hover:opacity-80 transition-opacity duration-200 group focus:outline-none focus-visible:ring-1 focus-visible:ring-[#17212C] whitespace-nowrap"
+              className="inline-flex items-center gap-[24px] pb-[7px] border-b-[1px] border-[#17212C] text-[#17212C] hover:opacity-80 transition-opacity duration-200 group focus:outline-none focus-visible:ring-1 focus-visible:ring-[#17212C] whitespace-nowrap"
             >
-              <span className="font-dmsans font-semibold text-[10px] leading-[15px] tracking-[1.3px] uppercase text-[#17212C] select-none whitespace-nowrap">
+              <span className="font-dmsans font-bold text-[12px] sm:text-[13px] leading-[18px] tracking-[1.4px] uppercase text-[#17212C] select-none whitespace-nowrap">
                 Discover our Range
               </span>
               <span className="w-[18px] h-[18px] flex items-center justify-center flex-none">
                 <svg
-                  className="w-[14px] h-[14px] transition-transform duration-200 group-hover:translate-x-1"
+                  className="w-[16px] h-[16px] transition-transform duration-200 group-hover:translate-x-1"
                   viewBox="0 0 16 16"
                   fill="none"
                   xmlns="http://www.w3.org/2000/svg"
@@ -71,7 +71,7 @@ export default function TheSealyDifference() {
                   <path
                     d="M2.5 8H13.5M9.5 4L13.5 8L9.5 12"
                     stroke="#17212C"
-                    strokeWidth="1.2"
+                    strokeWidth="1.8"
                     strokeLinecap="round"
                     strokeLinejoin="round"
                   />

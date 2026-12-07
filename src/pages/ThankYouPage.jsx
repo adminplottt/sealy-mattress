@@ -66,14 +66,14 @@ export default function ThankYouPage({ onNavigateHome }) {
 
         {/* Message */}
         <p className="mt-4 font-optima text-sm text-[#4A5568] leading-relaxed max-w-[380px]">
-          Upgrade to Sealy and enjoy an exclusive ₹10,000 exchange benefit on your new mattress.
+          Upgrade to Sealy and enjoy Upto 30% off with an exclusive exchange benefit on your new mattress.
         </p>
 
         {/* Back to Home Button */}
         <a
           href="/"
           onClick={handleHomeClick}
-          className="mt-8 w-full max-w-[200px] h-[45px] bg-[#25364A] hover:bg-[#1d2b3b] active:scale-[0.99] text-white rounded-[8px] font-optima font-medium text-sm flex items-center justify-center transition-all cursor-pointer shadow-md"
+          className="mt-8 w-full max-w-[220px] h-[48px] bg-[#25364A] hover:bg-[#1d2b3b] active:scale-[0.99] text-white rounded-[8px] font-optima font-bold text-base flex items-center justify-center transition-all cursor-pointer shadow-md"
         >
           Back to Home
         </a>

@@ -107,7 +107,7 @@ export default function Footer() {
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder="Enter Your mail to get exclusive offer"
-                className="absolute left-[8px] top-[12px] right-[92px] outline-none focus:outline-none focus:ring-0 border-0 bg-transparent placeholder:text-[#000000] text-[#000000] text-[12px] leading-[13px] font-optima"
+                className="absolute left-[8px] top-[12px] right-[104px] outline-none focus:outline-none focus:ring-0 border-0 bg-transparent placeholder:text-[#000000] text-[#000000] text-[12px] leading-[13px] font-optima"
                 style={{
                   fontFamily: "'Optima', sans-serif",
                   fontWeight: 400,
@@ -123,7 +123,7 @@ export default function Footer() {
               <button
                 type="submit"
                 disabled={isSubmitting}
-                className="absolute right-[9px] top-[9px] w-[81px] h-[23px] rounded-none flex items-center justify-center transition-colors duration-200 cursor-pointer hover:bg-[#2e425a] active:bg-[#1c2938] disabled:opacity-70 disabled:cursor-not-allowed"
+                className="absolute right-[7px] top-[6px] w-[90px] h-[29px] rounded-none flex items-center justify-center transition-colors duration-200 cursor-pointer hover:bg-[#2e425a] active:bg-[#1c2938] disabled:opacity-70 disabled:cursor-not-allowed"
                 style={{
                   background: '#25364A',
                   borderRadius: '0px',
@@ -133,9 +133,9 @@ export default function Footer() {
                   style={{
                     fontFamily: "'Optima', sans-serif",
                     fontStyle: 'normal',
-                    fontWeight: 400,
-                    fontSize: '12px',
-                    lineHeight: '13px',
+                    fontWeight: 700,
+                    fontSize: '13px',
+                    lineHeight: '15px',
                     color: '#FFFFFF',
                     textAlign: 'center',
                   }}

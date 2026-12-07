@@ -30,7 +30,7 @@ export default function ExchangeOfferSection({ onClaimOffer }) {
 
         <div className="w-full max-w-[500px] py-[20px] sm:py-[25px] lg:py-[30px]">
           <p className="font-optima font-normal text-[14px] sm:text-[15px] leading-[22px] sm:leading-[24px] lg:leading-[26px] text-white text-center">
-            Upgrade to Sealy and enjoy an exclusive ₹10,000 exchange benefit on your new mattress.*
+            Upgrade to Sealy and enjoy Upto 30% off with an exclusive exchange benefit on your new mattress.*
           </p>
         </div>
 
@@ -38,9 +38,12 @@ export default function ExchangeOfferSection({ onClaimOffer }) {
           <button
             type="button"
             onClick={onClaimOffer}
-            className="w-[185px] h-[55px] sm:h-[57px] px-6 sm:px-[26px] py-[18px] sm:py-[20px] bg-[#25364A] hover:bg-[#2e425a] active:bg-[#1c2938] border border-white/10 rounded-[4px] flex items-center justify-center transition-colors duration-200 cursor-pointer shadow-lg group focus:outline-none focus-visible:ring-2 focus-visible:ring-white/40"
+            className="w-fit min-w-[215px] sm:min-w-[235px] h-[56px] sm:h-[60px] px-7 sm:px-8 py-[18px] sm:py-[20px] bg-[#25364A] hover:bg-[#2e425a] active:bg-[#1c2938] border border-white/10 rounded-[4px] flex items-center justify-center transition-colors duration-200 cursor-pointer shadow-lg group focus:outline-none focus-visible:ring-2 focus-visible:ring-white/40"
           >
-            <span className="w-auto sm:w-[133px] font-optima font-[550] text-[13px] sm:text-[14px] leading-[16px] text-center tracking-[1.32px] uppercase text-white select-none whitespace-nowrap">
+            <span
+              className="w-auto font-optima font-bold text-[15px] sm:text-[17px] leading-[20px] text-center tracking-[1.32px] uppercase text-white select-none whitespace-nowrap"
+              style={{ fontWeight: 700 }}
+            >
               Get your offer
             </span>
           </button>

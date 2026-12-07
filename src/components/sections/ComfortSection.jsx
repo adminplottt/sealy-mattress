@@ -201,13 +201,13 @@ export default function ComfortSection() {
               <a
                 href="#range"
                 onClick={handleButtonClick}
-                className="w-[190px] h-[44px] px-6 bg-white hover:bg-[#D7F0FF] active:scale-[0.98] text-[#25364A] rounded-[4px] flex items-center justify-center transition-all duration-200 cursor-pointer shadow-md select-none focus:outline-none focus-visible:ring-2 focus-visible:ring-white"
+                className="w-fit min-w-[215px] h-[48px] px-7 bg-white hover:bg-[#D7F0FF] active:scale-[0.98] text-[#25364A] rounded-[4px] flex items-center justify-center transition-all duration-200 cursor-pointer shadow-md select-none focus:outline-none focus-visible:ring-2 focus-visible:ring-white"
               >
                 <span
-                  className="font-optima text-[13px] leading-[16px] text-center tracking-[1.32px] capitalize text-[#25364A] select-none whitespace-nowrap"
+                  className="font-optima text-[15px] leading-[18px] text-center tracking-[1.32px] capitalize text-[#25364A] select-none whitespace-nowrap"
                   style={{
                     fontFamily: "'Optima', sans-serif",
-                    fontWeight: 550,
+                    fontWeight: 700,
                     letterSpacing: '1.32px',
                   }}
                 >

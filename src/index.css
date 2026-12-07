@@ -524,8 +524,8 @@ html, body {
 
 /* Sealy Posturepedic Palatial Crest text */
 .figma-card-title {
-  width: calc(100% - 135px);
-  max-width: 305px;
+  width: calc(100% - 150px);
+  max-width: 290px;
   font-family: 'Optima', sans-serif;
   font-style: normal;
   font-weight: 550;
@@ -540,8 +540,10 @@ html, body {
 
 /* Frame 36: Get Your Offer button */
 .figma-btn-frame-36 {
-  width: 119px;
-  height: 34px;
+  width: auto;
+  min-width: 136px;
+  height: 38px;
+  padding: 0 14px;
   background: #25364A;
   border-radius: 4px;
   border: none;
@@ -565,8 +567,8 @@ html, body {
 .figma-btn-text {
   font-family: 'Optima', sans-serif;
   font-style: normal;
-  font-weight: 550;
-  font-size: 14px;
+  font-weight: 700;
+  font-size: 15px;
   line-height: 28px;
   display: flex;
   align-items: center;
@@ -593,8 +595,8 @@ html, body {
     padding: 0 14px;
   }
   .figma-card-title {
-    width: calc(100% - 120px);
-    max-width: 185px;
+    width: calc(100% - 132px);
+    max-width: 175px;
     font-size: 13.5px;
     line-height: 18px;
     white-space: normal;
@@ -603,10 +605,13 @@ html, body {
     align-items: center;
   }
   .figma-btn-frame-36 {
-    width: 105px;
-    height: 34px;
+    width: auto;
+    min-width: 120px;
+    padding: 0 12px;
+    height: 36px;
   }
   .figma-btn-text {
-    font-size: 12px;
+    font-weight: 700;
+    font-size: 13px;
   }
 }
