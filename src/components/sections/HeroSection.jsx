@@ -2,75 +2,223 @@ import Navbar from '../layout/Navbar';
 
 export default function HeroSection({ onClaimOffer }) {
   return (
-    <section className="hero-bg relative w-full h-[851px] min-h-[851px] overflow-hidden bg-black">
-      <div className="absolute inset-0 bg-black/40 z-0 pointer-events-none" />
-
+    <section className="hero-bg relative w-full min-h-[760px] h-[760px] sm:h-[851px] sm:min-h-[851px] overflow-hidden bg-[#F4F5F0]">
       <Navbar onClaimOffer={onClaimOffer} />
 
-      <div className="relative w-full max-w-[1440px] h-full mx-auto px-4 sm:px-10 lg:px-12">
-        <div className="absolute left-1/2 -translate-x-1/2 top-1/2 -translate-y-1/2 sm:top-[169px] sm:translate-y-0 w-full max-w-[722px] h-auto sm:h-[325px] px-4 sm:px-0 flex flex-col items-center gap-[6px] z-10">
-          <div className="w-full max-w-[722px] flex flex-col items-center pt-2 sm:pt-4 flex-none order-0 self-stretch">
-            <h1 className="w-full lg:w-[722px] font-gotham font-medium text-3xl sm:text-5xl lg:text-[64px] leading-tight sm:leading-[58px] lg:leading-[70px] text-center tracking-[-1px] sm:tracking-[-2px] lg:tracking-[-3px] text-white select-none flex items-center justify-center">
-              It&apos;s Time to Upgrade
-              <br />
-              Your Sleep.
-            </h1>
-          </div>
-
-          <div className="w-full max-w-[560px] flex flex-col justify-center items-center py-[14px] sm:py-[16px] flex-none order-1">
-            <p className="w-full font-optima font-normal text-[14px] sm:text-[16px] leading-[22px] sm:leading-[27px] text-center text-[#E7ECED]">
-              Exchange your old mattress and enjoy{' '}
-              <span className="relative inline-block whitespace-nowrap text-[#B0A774] font-medium">
-                <span className="relative z-10">Upto 30% OFF</span>
-                <img
-                  src="/images/brush-stroke.png"
-                  alt=""
-                  aria-hidden="true"
-                  className="absolute left-[-2%] -bottom-[4px] sm:-bottom-[6px] w-[104%] h-auto pointer-events-none select-none max-w-none"
-                />
-              </span>{' '}
-              on your new Sealy mattress.
-            </p>
-          </div>
-
-          <div className="w-full max-w-[700px] h-auto sm:h-[62px] flex justify-center items-center flex-none order-2 self-stretch">
-            <button
-              type="button"
-              onClick={onClaimOffer}
-              className="w-auto min-w-[240px] sm:min-w-[340px] max-w-full h-[48px] sm:h-[62px] py-2.5 sm:py-[20px] px-5 sm:px-[30px] bg-[#FFFFFF] hover:bg-white/95 active:scale-[0.99] rounded-[4px] flex flex-row items-center justify-between gap-3 sm:gap-[24px] transition-all duration-200 cursor-pointer shadow-lg group focus:outline-none focus-visible:ring-2 focus-visible:ring-white/40"
-            >
+      <div className="relative w-full max-w-[1440px] h-full mx-auto px-4 sm:px-10 lg:px-12 pt-[112px] sm:pt-[140px] lg:pt-[150px] pb-12 sm:pb-[36px] flex flex-col items-center justify-between">
+        <div className="w-full max-w-[722px] flex flex-col items-center z-10 flex-none">
+          <div className="w-full flex flex-col items-center justify-center flex-none">
+            <h1 className="w-full lg:w-[722px] font-gotham text-[34px] sm:text-[52px] lg:text-[64px] leading-[40px] sm:leading-[60px] lg:leading-[72px] text-center tracking-[-1px] sm:tracking-[-1.5px] lg:tracking-[-2px] select-none">
               <span
-                className="w-auto font-optima text-[14px] sm:text-[18px] leading-[18px] sm:leading-[20px] text-center uppercase text-[#25364A] tracking-[0.8px] sm:tracking-[1.32px] font-bold whitespace-nowrap select-none flex items-center justify-center antialiased"
+                className="text-[#25364A]"
                 style={{
-                  fontFamily: "'Optima', sans-serif",
-                  fontWeight: 700,
+                  fontFamily: "'Gotham', sans-serif",
+                  fontStyle: 'normal',
+                  fontWeight: 325,
+                  color: '#25364A',
                 }}
               >
-                Claim Upto 30% off
+                It&apos;s Time to{' '}
               </span>
-
-              <span className="w-4 h-4 sm:w-[20px] sm:h-[20px] flex items-center justify-center flex-none order-1">
+              <span
+                className="relative inline-block text-[#073D7D]"
+                style={{
+                  fontFamily: "'Gotham', sans-serif",
+                  fontStyle: 'normal',
+                  fontWeight: 700,
+                  color: '#073D7D',
+                }}
+              >
+                <span className="relative z-10">Upgrade</span>
                 <svg
-                  className="w-4 h-4 sm:w-[20px] sm:h-[20px] transition-transform duration-200 group-hover:translate-x-1"
-                  viewBox="0 0 18 18"
+                  viewBox="0 0 260 16"
                   fill="none"
                   xmlns="http://www.w3.org/2000/svg"
                   aria-hidden="true"
+                  preserveAspectRatio="none"
+                  className="absolute left-[-2%] bottom-[1px] sm:bottom-[3px] lg:bottom-[4px] w-[104%] h-[9px] sm:h-[11px] lg:h-[13px] pointer-events-none select-none z-0"
                 >
                   <path
-                    d="M3 9H15M10.5 4.5L15 9L10.5 13.5"
-                    stroke="#25364A"
-                    strokeWidth="2"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
+                    d="M2 10.5C58 5.8 148 3.2 257 4.2C259.2 4.3 259.2 6.2 256.8 6.6C162 8.2 66 11.2 3.5 14.5C0.5 14.8 0 11.8 2 10.5Z"
+                    fill="#FDBA14"
                   />
                 </svg>
               </span>
-            </button>
+              <br />
+              <span
+                className="text-[#25364A]"
+                style={{
+                  fontFamily: "'Gotham', sans-serif",
+                  fontStyle: 'normal',
+                  fontWeight: 500,
+                  color: '#25364A',
+                }}
+              >
+                Your Sleep.
+              </span>
+            </h1>
+          </div>
+
+          <div className="w-full max-w-[595px] mt-3 sm:mt-[12px] flex flex-row flex-wrap justify-center items-center gap-x-[9px] gap-y-2 flex-none">
+            <span
+              className="font-optima text-[15px] sm:text-[16px] leading-[27px] text-[#25364A]"
+              style={{
+                fontFamily: "'Optima', sans-serif",
+                fontStyle: 'normal',
+                fontWeight: 500,
+                color: '#25364A',
+              }}
+            >
+              Enjoy
+            </span>
+
+            <span className="inline-flex items-center justify-center w-[116px] h-[27px] bg-[#FDBA14] rounded-[4px] flex-none">
+              <span
+                className="font-optima text-[20px] leading-[27px] font-bold text-[#25364A] whitespace-nowrap select-none"
+                style={{
+                  fontFamily: "'Optima', sans-serif",
+                  fontStyle: 'normal',
+                  fontWeight: 700,
+                  fontSize: '20px',
+                  lineHeight: '27px',
+                  color: '#25364A',
+                }}
+              >
+                30% OFF
+              </span>
+            </span>
+
+            <span
+              className="font-optima text-[15px] sm:text-[16px] leading-[27px] text-[#25364A]"
+              style={{
+                fontFamily: "'Optima', sans-serif",
+                fontStyle: 'normal',
+                fontWeight: 500,
+                color: '#25364A',
+              }}
+            >
+              on your new Sealy mattress.
+            </span>
           </div>
         </div>
 
-        <div className="absolute left-1/2 -translate-x-1/2 md:left-10 lg:left-12 md:translate-x-0 bottom-6 sm:bottom-8 md:bottom-auto md:top-[773px] z-20 flex flex-row items-center justify-center gap-[12px] w-[148px] h-[12px] select-none pointer-events-none">
+        <div className="relative z-20 flex flex-col items-center w-full max-w-[360px] flex-none mb-5 sm:mb-0">
+          <div className="flex flex-row items-start justify-center gap-2 sm:gap-[7px] mb-3 sm:mb-4">
+            <div className="w-[104px] sm:w-[110px] h-[104px] sm:h-[108px] flex flex-col items-center flex-none">
+              <div className="w-[56px] h-[56px] sm:w-[60px] sm:h-[60px] rounded-full bg-[#FFFFFF] flex items-center justify-center shadow-sm flex-none">
+                <img
+                  src="/images/Vector.png"
+                  alt="Better Spine Support"
+                  className="w-[42px] h-[42px] sm:w-[45px] sm:h-[45px] object-contain select-none pointer-events-none"
+                />
+              </div>
+              <p
+                className="w-full sm:w-[110px] h-[36px] mt-[10px] sm:mt-[12px] text-center select-none"
+                style={{
+                  fontFamily: "'Optima', sans-serif",
+                  fontStyle: 'normal',
+                  fontWeight: 700,
+                  fontSize: '14px',
+                  lineHeight: '120.46%',
+                  color: '#25364A',
+                }}
+              >
+                Better Spine Support
+              </p>
+            </div>
+
+            <div className="w-[104px] sm:w-[110px] h-[104px] sm:h-[107px] flex flex-col items-center flex-none">
+              <div className="w-[56px] h-[56px] sm:w-[60px] sm:h-[60px] rounded-full bg-[#FFFFFF] flex items-center justify-center shadow-sm flex-none">
+                <img
+                  src="/images/wake-up_15180487 1.png"
+                  alt="All Night Comfort"
+                  className="w-[38px] h-[38px] sm:w-[40px] sm:h-[40px] object-contain select-none pointer-events-none"
+                />
+              </div>
+              <p
+                className="w-full sm:w-[110px] h-[36px] mt-[10px] sm:mt-[11px] text-center select-none"
+                style={{
+                  fontFamily: "'Optima', sans-serif",
+                  fontStyle: 'normal',
+                  fontWeight: 700,
+                  fontSize: '14px',
+                  lineHeight: '120.46%',
+                  color: '#25364A',
+                }}
+              >
+                All Night
+                <br />
+                Comfort
+              </p>
+            </div>
+
+            <div className="w-[104px] sm:w-[110px] h-[104px] sm:h-[107px] flex flex-col items-center flex-none">
+              <div className="w-[56px] h-[56px] sm:w-[60px] sm:h-[60px] rounded-full bg-[#FFFFFF] flex items-center justify-center shadow-sm flex-none">
+                <img
+                  src="/images/trust_4474325 1.png"
+                  alt="Trusted Global Brand"
+                  className="w-[33px] h-[33px] sm:w-[35px] sm:h-[35px] object-contain select-none pointer-events-none"
+                />
+              </div>
+              <p
+                className="w-full sm:w-[110px] h-[36px] mt-[10px] sm:mt-[11px] text-center select-none"
+                style={{
+                  fontFamily: "'Optima', sans-serif",
+                  fontStyle: 'normal',
+                  fontWeight: 700,
+                  fontSize: '14px',
+                  lineHeight: '120.46%',
+                  color: '#25364A',
+                }}
+              >
+                Trusted
+                <br />
+                Global Brand
+              </p>
+            </div>
+          </div>
+
+          <button
+            type="button"
+            onClick={onClaimOffer}
+            className="w-[285px] max-w-full h-[58px] sm:h-[64px] py-4 sm:py-[20px] px-[26px] bg-[#FDBA14] hover:bg-[#f0ad0a] active:scale-[0.99] rounded-[8px] flex flex-row items-center justify-center gap-[15px] transition-all duration-200 cursor-pointer shadow-lg group focus:outline-none focus-visible:ring-2 focus-visible:ring-[#25364A]/40"
+          >
+            <span
+              className="w-[194px] h-[17px] font-optima text-[16px] leading-[16px] text-center uppercase text-[#25364A] tracking-[1.32px] font-bold whitespace-nowrap select-none flex items-center justify-center flex-none order-0 grow-0 antialiased"
+              style={{
+                fontFamily: "'Optima', sans-serif",
+                fontStyle: 'normal',
+                fontWeight: 700,
+                fontSize: '16px',
+                lineHeight: '16px',
+                letterSpacing: '1.32px',
+                color: '#25364A',
+              }}
+            >
+              Claim your 30% off
+            </span>
+
+            <span className="w-[18px] h-[18px] flex items-center justify-center flex-none order-1">
+              <svg
+                className="w-[18px] h-[18px] transition-transform duration-200 group-hover:translate-x-1"
+                viewBox="0 0 18 18"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true"
+              >
+                <path
+                  d="M3 9H15M10.5 4.5L15 9L10.5 13.5"
+                  stroke="#25364A"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+              </svg>
+            </span>
+          </button>
+        </div>
+
+        <div className="absolute left-1/2 -translate-x-1/2 md:left-10 lg:left-12 md:translate-x-0 bottom-3 sm:bottom-[36px] z-20 flex flex-row items-center justify-center gap-[12px] w-[148px] h-[12px] select-none pointer-events-none">
           <div className="w-[35px] h-[1px] bg-white flex-none order-0" />
 
           <span className="w-[101px] h-[12px] font-dmsans font-normal text-[8px] leading-[12px] tracking-[1.44px] uppercase text-white flex-none order-1 whitespace-nowrap">

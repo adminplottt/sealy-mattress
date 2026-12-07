@@ -115,7 +115,6 @@ export default function ComfortSection() {
         </div>
 
         <div className="w-full mt-6 sm:mt-8 lg:mt-[36px] pb-0 lg:pb-[45px]">
-          {/* Mobile View (< sm): Smooth Horizontal Scroll with 2 cards visible & fixed center button */}
           <div className="block sm:hidden">
             <div
               ref={scrollRef}
@@ -161,7 +160,6 @@ export default function ComfortSection() {
               ))}
             </div>
 
-            {/* Mobile Navigation Arrows (Back & Forth) */}
             <div className="flex items-center justify-center gap-4 mt-4">
               <button
                 type="button"
@@ -196,7 +194,6 @@ export default function ComfortSection() {
               </button>
             </div>
 
-            {/* Center "Find your mattress" Button */}
             <div className="flex items-center justify-center mt-5">
               <a
                 href="#range"
@@ -217,7 +214,6 @@ export default function ComfortSection() {
             </div>
           </div>
 
-          {/* Desktop / Tablet Grid (sm: and up) */}
           <div className="hidden sm:grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4 lg:gap-[18px]">
             {STATS_DATA.map((item) => (
               <article

@@ -35,14 +35,12 @@ export default function ThankYouPage({ onNavigateHome }) {
   return (
     <div className="min-h-screen bg-[#F4F5F0] flex items-center justify-center p-4 sm:p-6">
       <div className="w-full max-w-[480px] bg-white rounded-[10px] p-8 sm:p-12 shadow-lg border border-black/5 text-center flex flex-col items-center">
-        {/* Brand Logo */}
         <img
           src="/images/footerlogo.png"
           alt="Sealy Posturepedic"
           className="w-[110px] sm:w-[130px] h-auto object-contain select-none mb-6"
         />
 
-        {/* Checkmark Icon */}
         <div className="w-16 h-16 rounded-full bg-[#D7F0FF] flex items-center justify-center text-[#25364A] mb-5">
           <svg
             className="w-8 h-8"
@@ -55,7 +53,6 @@ export default function ThankYouPage({ onNavigateHome }) {
           </svg>
         </div>
 
-        {/* Heading */}
         <h1 className="font-orpheus text-3xl sm:text-4xl text-[#242424] font-medium select-none">
           Thank You{displayName ? `, ${displayName}` : ''}!
         </h1>
@@ -64,12 +61,10 @@ export default function ThankYouPage({ onNavigateHome }) {
           Offer Claimed Successfully
         </p>
 
-        {/* Message */}
         <p className="mt-4 font-optima text-sm text-[#4A5568] leading-relaxed max-w-[380px]">
           Upgrade to Sealy and enjoy Upto 30% off with an exclusive exchange benefit on your new mattress.
         </p>
 
-        {/* Back to Home Button */}
         <a
           href="/"
           onClick={handleHomeClick}

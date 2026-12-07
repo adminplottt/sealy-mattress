@@ -46,14 +46,12 @@ export default function TestimonialsSection() {
   return (
     <section className="relative w-full min-h-[440px] lg:min-h-[459px] bg-[#D7F0FF] overflow-hidden py-10 lg:py-0 -mt-[1px] flex flex-col justify-center">
       <div className="relative w-full max-w-[1127px] mx-auto px-4 sm:px-6 lg:px-0 flex flex-col items-center justify-center pt-0 lg:pt-[40px] pb-0 lg:pb-[45px]">
-        {/* Better sleep Happier mornings Heading */}
         <h2 className="figma-better-sleep select-none">
           Better sleep
           <br />
           Happier mornings
         </h2>
 
-        {/* 3 Review Cards Container - exactly 1127px wide, matching heading */}
         <div className="w-full max-w-[1127px] mt-6 sm:mt-8 lg:mt-[36px]">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6 lg:gap-[23.5px]">
             {TESTIMONIALS.map((review) => (
@@ -88,7 +86,6 @@ export default function TestimonialsSection() {
           </div>
         </div>
 
-        {/* Mobile-only "Find your mattress" Button */}
         <div className="flex sm:hidden items-center justify-center mt-6">
           <a
             href="#range"
